@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What You Need to Know: AI</title>
+    <style>
+        @media only screen and (max-width: 620px) {
+            .main-container {
+                width: 100% !important;
+            }
+            .content-padding {
+                padding-left: 20px !important;
+                padding-right: 20px !important;
+            }
+            .header-padding {
+                padding: 25px 20px !important;
+            }
+            .section-title {
+                font-size: 20px !important;
+            }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #0f0f1a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color: #0f0f1a;">
+        <tr>
+            <td align="center" style="padding: 20px 10px;">
+                <!-- Main Container -->
+                <table role="presentation" class="main-container" width="100%" cellspacing="0" cellpadding="0" style="max-width: 600px; background-color: #1a1a2e; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+
+                    <!-- Header -->
+                    <tr>
+                        <td class="header-padding" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 35px 30px; border-radius: 12px 12px 0 0;">
+                            <h1 style="margin: 0; color: #ffffff; font-size: 26px; font-weight: 600; letter-spacing: -0.5px;">
+                                What You Need to Know: AI
+                            </h1>
+                            <p style="margin: 10px 0 0 0; color: rgba(255,255,255,0.8); font-size: 14px;">
+                                December 07, 2026
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- This Week in AI (Main News Section) -->
+                    <tr>
+                        <td class="content-padding" style="padding: 25px 30px;">
+                            <h2 class="section-title" style="margin: 0 0 15px 0; color: #ffffff; font-size: 21px; border-bottom: 2px solid #667eea; padding-bottom: 10px; font-weight: 600;">
+                                This Week in AI
+                            </h2>
+                            <div style="color: #e2e8f0; font-size: 15px; line-height: 1.7;">
+                                <h3>This Week in AI: Security Moves and Scientific AI Take Center Stage</h3>
+
+<p>This week's news skewed toward infrastructure and trust rather than flashy new models. Anthropic and OpenAI issued a rare joint statement on post-quantum cryptography, Anthropic closed its IPO, and Google DeepMind pushed further into science-specific AI tooling with CellGemma and upgrades to Antigravity. Here's what practitioners need to know.</p>
+
+<h3>CellGemma Aims to Accelerate Cancer Research</h3>
+<p>Google DeepMind released <strong>CellGemma</strong>, a model designed to predict how cells respond to different conditions and treatments. For researchers in computational biology and drug discovery, this offers a faster, cheaper way to screen hypotheses before running expensive wet-lab experiments. Worth a look if you work anywhere near the bio/pharma ML stack.</p>
+<p><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Read more</a></p>
+
+<h3>Google Antigravity Adds Scientific Data Curation Tools</h3>
+<p>Antigravity now includes customizations that turn raw papers into structured datasets and help verify citations in manuscripts. This is a practical win for research teams and R&D orgs trying to reduce manual literature review time and improve citation accuracy — a persistent pain point when using LLMs for scientific writing.</p>
+<p><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Read more</a></p>
+
+<h3>Anthropic and OpenAI Issue Joint Statements on Cryptography</h3>
+<p>In an unusual display of cross-lab coordination, Anthropic and OpenAI published a <strong>joint statement on cryptographic advances</strong> alongside a separate statement urging transition to <strong>post-quantum cryptography</strong>. For security and infrastructure teams, this is a signal to start auditing systems for quantum-vulnerable encryption now, rather than waiting for a forcing event.</p>
+<p><a href="https://www.anthropic.com/news/joint-statement-cryptography">Cryptography statement</a> | <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Post-quantum statement</a></p>
+
+<h3>Anthropic Closes Its IPO</h3>
+<p>Anthropic finalized its initial public offering, including full exercise of the underwriters' option and a concurrent private placement. This cements Anthropic's position as a public company and will likely bring increased financial disclosure and scrutiny going forward — relevant context for anyone building on Claude or tracking the competitive landscape among frontier labs.</p>
+<p><a href="https://www.anthropic.com/news/ipo-close">Read more</a></p>
+
+<h3>Anthropic Talks Pretraining Loss as a Capability Signal</h3>
+<p>Chief Science Officer Jared Kaplan shared Anthropic's pretraining loss curve and discussed the tradeoffs of using loss as a proxy for pacing frontier model development. It's a useful read for ML practitioners thinking about how labs benchmark progress internally, beyond public eval leaderboards.</p>
+<p><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Read more</a></p>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Divider -->
+                    <tr>
+                        <td class="content-padding" style="padding: 0 30px;">
+                            <hr style="border: none; border-top: 1px solid #2d3748; margin: 0;">
+                        </td>
+                    </tr>
+
+                    <!-- Tools Section -->
+                    <tr>
+                        <td class="content-padding" style="padding: 25px 30px;">
+                            <h2 class="section-title" style="margin: 0 0 15px 0; color: #ffffff; font-size: 21px; border-bottom: 2px solid #48bb78; padding-bottom: 10px; font-weight: 600;">
+                                Tools &amp; Repos
+                            </h2>
+                            <div style="color: #e2e8f0; font-size: 15px; line-height: 1.7;">
+                                <p><strong><a href="https://github.com/Infisical/infisical">Infisical</a></strong> — An open-source platform for managing secrets, certificates, and access control, with built-in support for securing AI agents. Good for developers and DevOps teams who need to safely store and distribute credentials across services and AI pipelines.</p>
+<p><strong><a href="https://github.com/PostHog/posthog">PostHog</a></strong> — A full-stack product analytics platform offering AI observability, session replay, feature flags, and error tracking to help teams understand and improve their applications. Good for product teams and engineers building AI-powered or data-driven products who need visibility into user behavior and system performance.</p>
+<p><strong><a href="https://github.com/vlang/v">V</a></strong> — A simple, fast, and safe compiled programming language that compiles itself in under a second with zero dependencies. Good for developers seeking a lightweight alternative to C/C++ for building performant backend or systems-level tools, including AI infrastructure.</p>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Divider -->
+                    <tr>
+                        <td class="content-padding" style="padding: 0 30px;">
+                            <hr style="border: none; border-top: 1px solid #2d3748; margin: 0;">
+                        </td>
+                    </tr>
+
+                    <!-- Research Section -->
+                    <tr>
+                        <td class="content-padding" style="padding: 25px 30px;">
+                            <h2 class="section-title" style="margin: 0 0 15px 0; color: #ffffff; font-size: 21px; border-bottom: 2px solid #ed8936; padding-bottom: 10px; font-weight: 600;">
+                                Research Worth Knowing
+                            </h2>
+                            <div style="color: #e2e8f0; font-size: 15px; line-height: 1.7;">
+                                <h3>A Free Tool to Check If Your AI Model Leaks Training Data</h3>
+<p>Researchers released PANAME, an open-source Python library that tests AI models for privacy vulnerabilities like membership inference (can attackers tell if specific data was used in training?) and data reconstruction attacks. It works with models accessed locally or via API, making it a practical drop-in tool for privacy audits before deployment.</p>
+<a href="https://arxiv.org/abs/2612.07943v1">PANAME: An Open-Source Library for Evaluating the Privacy of AI Models</a>
+
+<h3>Simpler Robot Policies Work Just As Well</h3>
+<p>This paper shows that complex techniques used in robot "world models"—like future imagination and iterative action denoising—may be unnecessary. A much simpler approach (directly regressing actions from good pretrained visual features) matches performance, suggesting teams building robot policies can cut significant engineering complexity.</p>
+<a href="https://arxiv.org/abs/2612.07966v1">A Simple World Action Model</a>
+
+<h3>General LLMs Can Predict Protein and Gene Mutation Effects</h3>
+<p>General-purpose language models matched or beat specialized biological models at predicting the effects of mutations across different molecular systems, using zero-shot and few-shot prompting. This suggests teams in biotech/pharma may not need bespoke models for variant-effect pr
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td class="content-padding" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 20px 30px; border-radius: 0 0 12px 12px; border-top: 1px solid #2d3748;">
+                            <p style="margin: 0 0 10px 0; color: #718096; font-size: 12px; text-align: center;">
+                                Sources: Anthropic, DeepMind, Import AI, Ahead of AI, arXiv, GitHub
+                            </p>
+                            <p style="margin: 0; color: #718096; font-size: 11px; text-align: center;">
+                                <a href="{{UNSUBSCRIBE_URL}}" style="color: #667eea; text-decoration: none;">Unsubscribe</a>
+                            </p>
+                        </td>
+                    </tr>
+
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
